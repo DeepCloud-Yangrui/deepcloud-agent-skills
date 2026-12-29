@@ -1,0 +1,7 @@
+interface:
+  display_name: "伪纪录片图文（xuanyituwen 增强版）"
+  short_description: "把事件种子编成连续、带伏笔与恐怖落点的无字伪记录图组，含选题、逻辑检查、拍摄方式与 storyboard JSON"
+  default_prompt: "使用 $mockumentary，把这个事件种子编成一套默认七张的无字伪纪录片图组，锁定场景空间锚点，并导出 storyboard.json。"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,71 @@
+{
+  "schema_version": 7,
+  "title": "未命名微纪录片",
+  "mode": "character_pov",
+  "aspect_ratio": "9:16",
+  "author_facts": [
+    "角色正在寻找一个失踪的人"
+  ],
+  "visible_evidence": [
+    "S01中可见失踪者的具体随身物"
+  ],
+  "audience_inference": [
+    "失踪者曾经过这里"
+  ],
+  "characters": [
+    {
+      "id": "观察者",
+      "visible_traits": ["左腕磨损黑表带"]
+    },
+    {
+      "id": "失踪者",
+      "visible_traits": ["红布鞋右脚鞋带缺失"]
+    }
+  ],
+  "identity_evidence": [],
+  "segments": [
+    {
+      "id": "SEG01",
+      "title": "进入",
+      "shot_ids": ["S01"],
+      "depends_on_segments": []
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "segment_id": "SEG01",
+      "narrative_role": "建立寻找方向",
+      "time_place": "深夜，废弃引水渠入口",
+      "pov_owner": "观察者",
+      "carrier": "eyes",
+      "observation": "渠底泥水里有一只熟悉的红布鞋",
+      "chosen_moment": "视线刚落在鞋面",
+      "body_visibility": [],
+      "must_see": ["红布鞋", "渠口编号7"],
+      "withheld": ["失踪者的位置"],
+      "continuity": {
+        "depends_on": [],
+        "anchors": ["渠口编号7"]
+      },
+      "state_changes": ["观察者确认失踪者来过"],
+      "scene_native_text": ["7"],
+      "caption": "她的鞋在这里。",
+      "trial_role": ["ordinary", "continuity", "key_expression"],
+      "visible_acceptance": ["红布鞋清晰可辨", "编号7位于左侧渠壁"],
+      "identity_evidence": [
+        {
+          "subject": "失踪者",
+          "feature": "红布鞋右脚鞋带缺失",
+          "visible_as": "右鞋空鞋眼"
+        }
+      ]
+    }
+  ],
+  "publication": {
+    "ai_fiction_notice": "AI生成，故事纯属虚构",
+    "captions": {
+      "S01": "她的鞋在这里。"
+    }
+  }
+}

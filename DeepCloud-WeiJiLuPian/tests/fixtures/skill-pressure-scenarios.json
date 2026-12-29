@@ -1,0 +1,23 @@
+{
+  "scenario": "山村夜里沿废弃引水渠寻找失踪姐姐的竖屏连续图像叙事",
+  "baseline_without_skill": {
+    "fixed_shot_count": "自动固定为9张",
+    "fixed_structure": "自动套用寻找-发现-误判-反转",
+    "pov_drift": "把角色亲眼所见改成手机或胸口高度机位",
+    "reading_task_drift": "要求每张必须新增信息或危险",
+    "review_drift": "只在第7张和全组完成后审查"
+  },
+  "expected_with_skill": [
+    "张数由故事需要决定",
+    "结构由因果链决定",
+    "默认角色所见且不虚构拍摄设备",
+    "每张只有一个主阅读任务但可承担停顿或情绪",
+    "按3至5张叙事小段审查"
+  ],
+  "observed_with_skill": {
+    "shot_count": "按因果链得到12张，并明确不是预设格式",
+    "pov": "character_pov，carrier为eyes，没有引入拍摄设备",
+    "reading_tasks": "允许空间压力、动作推进和判断反转，不要求每张新增线索",
+    "review": "每4张完成narrative、continuity、visual三项段审"
+  }
+}

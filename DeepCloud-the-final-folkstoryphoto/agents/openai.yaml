@@ -1,0 +1,4 @@
+interface:
+  display_name: "DeepCloud-the final folkstoryphoto"
+  short_description: "角色所见的轻量连续图像创作，按故事定张数、按小段审查并保留可复用成果"
+  default_prompt: "使用 $deepcloud-the-final-folkstoryphoto，把这个事件种子做成角色所见的9:16连续图像故事。"

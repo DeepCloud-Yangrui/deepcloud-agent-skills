@@ -1,0 +1,6 @@
+interface:
+  display_name: "DeepCloud-WeiJiLuPian"
+  short_description: "角色所见的竖屏连续视觉叙事"
+  default_prompt: "Use $deepcloud-weijilupian to turn this story seed into a character-POV vertical image sequence."
+policy:
+  allow_implicit_invocation: true

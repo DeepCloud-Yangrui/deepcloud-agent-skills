@@ -1,0 +1,310 @@
+{
+  "skills": [
+    {
+      "name": "error-learning",
+      "title": "任务错题本",
+      "summary": "把任务错误脱敏后记入 Notion，复测和回归检查通过后，将解决办法写回对应的个人技能。",
+      "repository": "codex-agent-error-learning"
+    },
+    {
+      "name": "notion-knowledge-manager",
+      "title": "Notion 知识库管理",
+      "summary": "分类收录笔记和视频总结，核对重复内容，维护个人知识库的导航与专题链接。",
+      "repository": "codex-notion-manager"
+    },
+    {
+      "name": "daily-recap",
+      "title": "Codex 工作日报",
+      "summary": "将本机多个 Codex 会话合并成中文日报，支持预览和按日期归档。",
+      "repository": "codex-daily-recap"
+    },
+    {
+      "name": "project-session-monitor",
+      "title": "项目会话进度汇总",
+      "summary": "汇总同一项目的 Codex 会话，生成要点树和关系图，识别重复工作、决策冲突与阻塞。",
+      "repository": "codex-project-session-monitor"
+    },
+    {
+      "name": "flashback-photo-album",
+      "title": "童年动画的直闪相册",
+      "summary": "每张直闪照都拍出代表人物和名场面，先送审 4–5 张，通过后完成全册 15–30 张。",
+      "repository": "codex-flashback-photo-album"
+    },
+    {
+      "name": "codex-minimaxh3",
+      "title": "MiniMax H3 视频工作流",
+      "summary": "从关键帧、分镜预演到视频生成、审片与可编辑工程交付。",
+      "repository": "codex-minimaxh3-workflow"
+    },
+    {
+      "name": "first-person-adventure-director",
+      "title": "第一视角分镜导演",
+      "summary": "把梗概或参考图拆成编号镜头和旁白，确认场景、人物与动作后再生成随拍图。",
+      "repository": "deepcloud-story-to-livephoto",
+      "path": "first-person-adventure-director"
+    },
+    {
+      "name": "oh-my-shushu-storyphoto",
+      "title": "生活化图文叙事",
+      "summary": "从人物的日常选择推进奇遇，安排画面揭示顺序与连载伏笔。",
+      "repository": "deepcloud-story-to-livephoto",
+      "path": "oh-my-shushu-storyphoto"
+    },
+    {
+      "name": "deepcloud-livephoto-server",
+      "title": "实况照片制作",
+      "summary": "在配置好的 Linux 服务器上生成动态候选，复核后制作 iPhone 实况照片。",
+      "repository": "deepcloud-story-to-livephoto",
+      "path": "deepcloud-livephoto-server"
+    },
+    {
+      "name": "first-person-ai-story",
+      "title": "第一人称故事",
+      "summary": "从日常生活里一处反常的细节切入，把一句创意写成完整的第一人称故事。",
+      "path": "first-person-ai-story",
+      "group": "故事与分镜"
+    },
+    {
+      "name": "first-person-storyboard-review",
+      "title": "分镜审查",
+      "summary": "检查现有分镜的格式、可拍性和视觉连续性，列出具体镜号与修改建议。",
+      "path": "first-person-storyboard-review",
+      "group": "故事与分镜"
+    },
+    {
+      "name": "adventure-story",
+      "title": "民间探秘",
+      "summary": "让普通人带着具体任务进村，从老人讲的禁忌追查到禁地背后的人为秘密。",
+      "path": "adventure-story",
+      "group": "故事与分镜"
+    },
+    {
+      "name": "horror-story-continuation",
+      "title": "恐怖故事续写",
+      "summary": "沿用原文的口述或调查日志风格，每次续写 1000 至 2000 字，结尾留一个疑点。",
+      "path": "horror-story-continuation",
+      "group": "故事与分镜"
+    },
+    {
+      "name": "lost-civilization-expedition",
+      "title": "失落文明考察",
+      "summary": "用第一人称记录遗迹、测量与档案，在结尾保留一处无法解释的数据。",
+      "path": "lost-civilization-expedition",
+      "group": "故事与分镜"
+    },
+    {
+      "name": "sci-fi-apocalypse-documentary",
+      "title": "科幻灾变档案",
+      "summary": "从未来某一天的事件出发，通过相互矛盾的文献和反复出现的数字揭开规律。",
+      "path": "sci-fi-apocalypse-documentary",
+      "group": "故事与分镜"
+    },
+    {
+      "name": "travel-vlog-misadventure",
+      "title": "旅行奇遇日志",
+      "summary": "从普通旅行视频的口吻开始，让路线、住宿和观众评论逐渐暴露异常。",
+      "path": "travel-vlog-misadventure",
+      "group": "故事与分镜"
+    },
+    {
+      "name": "true-crime-dossier",
+      "title": "案件档案叙事",
+      "summary": "用两份材料之间的矛盾带出证据链，逐一解释前文埋下的线索。",
+      "path": "true-crime-dossier",
+      "group": "故事与分镜"
+    },
+    {
+      "name": "urban-legend-continuation",
+      "title": "都市怪谈续写",
+      "summary": "从门禁、电梯和监控等城市设施中寻找异常，让人物逐步摸清背后的规则。",
+      "path": "urban-legend-continuation",
+      "group": "故事与分镜"
+    },
+    {
+      "name": "mockumentary",
+      "title": "伪纪录镜头设计",
+      "summary": "明确拍摄者、机位和空间参照，检查镜头来源是否合理，可整理成 JSON 分镜。",
+      "path": "DeepCloud-mockumentary",
+      "group": "图文工作流与改编版"
+    },
+    {
+      "name": "deepcloud-weijilupian",
+      "title": "竖屏伪纪录",
+      "summary": "按主角实际所见设计 9:16 竖图，每三到五张分段检查，不强制画出拍摄设备。",
+      "path": "DeepCloud-WeiJiLuPian/skills/deepcloud-weijilupian",
+      "group": "图文工作流与改编版"
+    },
+    {
+      "name": "deepcloud-the-final-folkstoryphoto",
+      "title": "角色视角竖图",
+      "summary": "以角色的实际视野组织 9:16 画面，按短段落生成和审查，逐段推进故事。",
+      "path": "DeepCloud-the-final-folkstoryphoto",
+      "group": "图文工作流与改编版"
+    },
+    {
+      "name": "the-final-folkstoryphoto-pro",
+      "title": "故事改编与镜头切换",
+      "summary": "把已有故事扩写为具体场景，可在角色视角与不露出拍摄者的客观机位间切换。",
+      "path": "the-final-folkstoryphoto-pro",
+      "group": "图文工作流与改编版"
+    },
+    {
+      "name": "thefinalstoryphoto-max",
+      "title": "跨题材图文",
+      "summary": "适用于民俗、历史、恐怖和日常故事，按情节调整图片数量、画面质感与节奏。",
+      "path": "thefinalstoryphoto-max",
+      "group": "图文工作流与改编版"
+    },
+    {
+      "name": "3-style-storyphoto",
+      "title": "三种叙事风格",
+      "summary": "可选「鼠鼠脑洞批发」「王子白日梦」「查干湖」三种模式来安排故事和画面。",
+      "path": "3-style-storyphoto",
+      "group": "图文工作流与改编版"
+    },
+    {
+      "name": "oh-my-folkstoryphoto-pro",
+      "title": "民俗长图集 Pro",
+      "summary": "在长图集流程中加强故事铺垫，根据题材调整画面的材质、光线和氛围。",
+      "path": "oh-my-folkstoryphoto-pro",
+      "group": "图文工作流与改编版"
+    },
+    {
+      "name": "douyin-bgm",
+      "title": "配乐标签与本地音频",
+      "summary": "查询公开配乐标签，从用户提供的本地授权视频中导出音轨或分离伴奏。",
+      "path": "douyin-bgm",
+      "group": "素材处理"
+    }
+  ],
+  "external": [
+    {
+      "area": "文档编写与交接",
+      "source": "https://github.com/github/awesome-copilot/tree/main/skills/create-readme",
+      "skills": [
+        "create-readme"
+      ]
+    },
+    {
+      "area": "文档编写与交接",
+      "source": "https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff",
+      "skills": [
+        "handoff"
+      ]
+    },
+    {
+      "area": "项目复盘与求职",
+      "source": "https://github.com/Hisn00w/ASu-skills",
+      "skills": [
+        "evidence-recap",
+        "project-guide",
+        "contributor",
+        "great-resume",
+        "make-resume",
+        "job-match",
+        "job-apply",
+        "offer",
+        "interview"
+      ]
+    },
+    {
+      "area": "剧本与故事",
+      "source": "https://github.com/yfge/salt-story",
+      "skills": [
+        "salt-story"
+      ]
+    },
+    {
+      "area": "剧本与故事",
+      "source": "",
+      "skills": [
+        "script-master"
+      ]
+    },
+    {
+      "area": "图文叙事",
+      "source": "https://github.com/AppApp777/xuanyituwen",
+      "skills": [
+        "xuanyituwen"
+      ]
+    },
+    {
+      "area": "图文叙事",
+      "source": "https://github.com/isLiuyx1/oh-my-folkstoryphoto",
+      "skills": [
+        "oh-my-folkstoryphoto"
+      ]
+    },
+    {
+      "area": "H3 与分镜",
+      "source": "https://github.com/seesee75-commits/ComfyUI-MiniMaxH3-Director",
+      "skills": [
+        "h3-director"
+      ]
+    },
+    {
+      "area": "H3 与分镜",
+      "source": "",
+      "skills": [
+        "chizhuxia-h3-dialogue-director"
+      ]
+    },
+    {
+      "area": "即梦创作工具",
+      "source": "https://jimeng.jianying.com/",
+      "skills": [
+        "dreamina-canvas-cli",
+        "jimeng-drama",
+        "jimeng-director-aesthetic",
+        "depth-motion-capture"
+      ]
+    },
+    {
+      "area": "剪辑与多轨",
+      "source": "https://github.com/yolain/ComfyUI-Easy-Media",
+      "skills": [
+        "easy-media-multitrack-workflow"
+      ]
+    },
+    {
+      "area": "HTML 视频制作",
+      "source": "https://github.com/heygen-com/hyperframes",
+      "skills": [
+        "hyperframes",
+        "hyperframes-cli",
+        "hyperframes-registry",
+        "style-sampling",
+        "media-use",
+        "reverse-any-video"
+      ]
+    },
+    {
+      "area": "视频分析",
+      "source": "https://github.com/JuneYaooo/rea-video",
+      "skills": [
+        "rea-video"
+      ]
+    },
+    {
+      "area": "视频分析",
+      "source": "https://github.com/kunchenguid/reav",
+      "skills": [
+        "reav"
+      ]
+    },
+    {
+      "area": "账号分析",
+      "source": "https://github.com/JuneYaooo/social-account-doctor",
+      "skills": [
+        "social-account-doctor"
+      ]
+    },
+    {
+      "area": "浏览器视频工具",
+      "source": "https://github.com/liulixiang1988/douyin-video-extension",
+      "skills": [
+        "douyin-download"
+      ]
+    }
+  ]
+}

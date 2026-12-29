@@ -1,0 +1,28 @@
+{
+  "name": "deepcloud-weijilupian",
+  "version": "1.0.0",
+  "description": "Character-POV vertical visual storytelling with small-segment review.",
+  "author": {
+    "name": "DeepCloud"
+  },
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "character-pov",
+    "vertical-story",
+    "visual-narrative",
+    "segment-review"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "DeepCloud-WeiJiLuPian",
+    "shortDescription": "角色所见的9:16连续视觉叙事",
+    "longDescription": "从角色动机和可见证据出发，按故事需要设计连续图像，并以3至5张叙事小段进行故事、连续性和画面审查。",
+    "developerName": "DeepCloud",
+    "category": "Creativity",
+    "capabilities": ["Interactive", "Write", "Image generation"],
+    "defaultPrompt": [
+      "使用 $deepcloud-weijilupian，把这个事件种子改编成角色所见的9:16连续图像故事。",
+      "使用 $deepcloud-weijilupian，按叙事小段审查这组分镜和候选图。"
+    ]
+  }
+}

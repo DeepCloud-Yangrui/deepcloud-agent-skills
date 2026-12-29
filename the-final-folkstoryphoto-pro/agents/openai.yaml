@@ -1,0 +1,4 @@
+interface:
+  display_name: "the final folkstoryphoto pro"
+  short_description: "强化故事、场景与分镜的9:16图文创作，允许隐形客观机位并保护未知与留白"
+  default_prompt: "使用 $the-final-folkstoryphoto-pro，把这个构想打磨成有现场感的故事与分镜，默认角色所见并允许隐形客观机位。"

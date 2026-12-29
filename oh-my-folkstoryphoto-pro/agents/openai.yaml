@@ -1,0 +1,4 @@
+interface:
+  display_name: "oh-my-folkstoryphoto-Pro"
+  short_description: "用可选故事方法与题材质感强化伪纪录图文，保留设备真实性、校准与完整发布流程"
+  default_prompt: "使用 $oh-my-folkstoryphoto-pro，依据我的构想选择有用的故事方法和题材质感，先完善真实性方案，再按原有门槛推进故事与分镜。"

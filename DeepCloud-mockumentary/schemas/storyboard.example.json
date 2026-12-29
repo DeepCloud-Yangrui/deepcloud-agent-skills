@@ -1,0 +1,357 @@
+{
+  "project": {
+    "title": "雪夜供销社",
+    "slug": "snowy-supply-coop",
+    "aspect_ratio": "9:16",
+    "final": { "width": 1080, "height": 1920, "format": "png", "color_mode": "RGB" },
+    "text_policy": "no_text",
+    "visual_preset": "真实记录感",
+    "frame_count": 7
+  },
+  "core": {
+    "core_unknown": "后屋的灯为什么自己亮，里面是谁",
+    "surface_story": "侄子雪夜帮姑父看店盘点，发现后屋异常",
+    "author_truth": "一个浑身是雪的人在关门前进了后屋取暖，一直没出来；他不是鬼，但侄子始终没真正看见他正脸",
+    "real_world_task": "雪夜替姑父值班、盘点货物、关好店门",
+    "ending_type": "突发惊吓",
+    "last_frame_landing": "老式电视黑屏反光里，后屋门口站着一个人，一直都在"
+  },
+  "characters": [
+    {
+      "id": "C1",
+      "name": "侄子（记录者）",
+      "role": "记录者",
+      "desire": "盘点完早点锁门回家",
+      "fear": "后屋有人、被姑父说没看好店",
+      "secret": "他怕黑，不敢一个人进后屋",
+      "appearance": "24岁，偏瘦，短黑发，脸冻得发红",
+      "clothing": "深色旧棉服，灰毛衣，黑裤，棉鞋",
+      "identifying_detail": "左手腕戴一块电子表，棉服袖口起球"
+    }
+  ],
+  "locations": [
+    {
+      "id": "L1",
+      "name": "老式供销社前店",
+      "spatial_structure": "进门是货架与玻璃柜台，尽头左墙是后屋门，右角柜台上放老式电视",
+      "lighting": "头顶白炽灯偏黄，窗外雪夜冷光",
+      "time": "冬夜21点左右，大雪",
+      "movable_objects": "扫把、账本、暖壶、塑料盆",
+      "fixed_anchors": "后屋门框、门扇、后窗、电视、灯开关"
+    },
+    {
+      "id": "L2",
+      "name": "后屋",
+      "spatial_structure": "堆放货箱的小储物间，尽头一扇后窗",
+      "lighting": "一盏拉线电灯，平时关着",
+      "time": "同夜",
+      "movable_objects": "货箱、旧棉门帘",
+      "fixed_anchors": "后窗、电灯拉线"
+    }
+  ],
+  "objects": [
+    { "id": "O1", "name": "后屋电灯拉线", "initial_position": "后屋门框旁", "state_change": "灯被拉开又被侄子关掉，最后又亮", "narrative_function": "核心异常信号", "last_seen": "frame7 亮" },
+    { "id": "O2", "name": "一串湿脚印", "initial_holder": "陌生人", "initial_position": "后屋地面", "state_change": "从后窗/门口延伸到货箱", "narrative_function": "证据", "last_seen": "frame6" },
+    { "id": "O3", "name": "后屋门闩", "initial_position": "后屋门扇内侧", "state_change": "侄子以为闩上，实际没闩", "narrative_function": "误导", "last_seen": "frame6" }
+  ],
+  "anchors": [
+    {
+      "id": "A01", "object": "后屋门框", "parent_surface": "墙面",
+      "bbox": { "x": 0.12, "y": 0.30, "w": 0.42, "h": 0.66 },
+      "neighbors": ["A02 门扇装在门框内", "A05 开关在门框左侧墙面"],
+      "orientation": "竖直，朝店内开", "scale": "占画面高度约三分之二",
+      "allowed_changes": "镜头远近导致屏幕投影变化",
+      "forbidden_changes": "镜像、移到右墙、改高度"
+    },
+    {
+      "id": "A02", "object": "后屋木门扇", "parent_surface": "门框",
+      "bbox": { "x": 0.14, "y": 0.32, "w": 0.38, "h": 0.62 },
+      "neighbors": ["A01 属于门框", "O3 门闩在门扇内侧"],
+      "orientation": "初始几乎闭合，留一道缝", "scale": "略小于门框",
+      "allowed_changes": "门缝宽度可变化、可被打开",
+      "forbidden_changes": "门闩跑到外侧、门扇镜像、合页换边"
+    },
+    {
+      "id": "A03", "object": "后屋后窗", "parent_surface": "后屋墙面",
+      "bbox": { "x": 0.55, "y": 0.38, "w": 0.22, "h": 0.18 },
+      "neighbors": ["位于后屋尽头墙面", "下方堆货箱"],
+      "orientation": "朝外，玻璃结霜", "scale": "小窗",
+      "allowed_changes": "霜花厚薄、室外明暗",
+      "forbidden_changes": "窗移到侧墙、变大"
+    },
+    {
+      "id": "A04", "object": "柜台上的老式电视", "parent_surface": "柜体",
+      "bbox": { "x": 0.60, "y": 0.55, "w": 0.34, "h": 0.22 },
+      "neighbors": ["放在右侧玻璃柜台上", "屏幕朝店内"],
+      "orientation": "屏幕略偏向店内和后屋方向", "scale": "老式厚机身",
+      "allowed_changes": "屏幕黑屏/柔光/反光变化",
+      "forbidden_changes": "电视换位置、屏幕朝向反转"
+    },
+    {
+      "id": "A05", "object": "后屋灯开关/拉线", "parent_surface": "墙面",
+      "bbox": { "x": 0.08, "y": 0.40, "w": 0.05, "h": 0.10 },
+      "neighbors": ["A01 在门框左侧墙面", "位于门框边缘"],
+      "orientation": "竖直拉线", "scale": "很小",
+      "allowed_changes": "拉线摆动",
+      "forbidden_changes": "开关移到门另一侧"
+    }
+  ],
+  "foreshadowing": [
+    { "id": "F1", "content": "后屋的灯走时是关的", "carrier": "电灯拉线/门缝光", "plant_frame": 1, "echo_frames": [2, 5], "payoff_frame": 7, "misdirection": "以为是电路接触不良", "status": "回收" },
+    { "id": "F2", "content": "雪地上/后屋的湿脚印", "carrier": "脚印", "plant_frame": 3, "echo_frames": [4], "payoff_frame": 7, "misdirection": "以为是自己踩的", "status": "回收" },
+    { "id": "F3", "content": "电视黑屏会倒映后屋", "carrier": "电视反光", "plant_frame": 1, "echo_frames": [6], "payoff_frame": 7, "misdirection": "", "status": "回收" }
+  ],
+  "frames": [
+    {
+      "index": 1,
+      "function": "建立",
+      "record_source": "手机照片",
+      "shooter": "侄子",
+      "shooting_mode": "first_person",
+      "camera_position": "站在前店中央，随手拍一圈",
+      "camera_reachable": true,
+      "time": "21:05",
+      "location_id": "L1",
+      "visible_facts": ["货架整齐", "玻璃柜台", "尽头后屋门闭合", "右侧柜台上的黑电视", "头顶黄灯亮"],
+      "should_notice": ["后屋门缝没有光", "电视屏幕是黑的、能倒映房间"],
+      "character_knows": "店里只有自己，后屋灯走时关了",
+      "character_judgment": "一切正常，准备盘点",
+      "action": "放下包，开柜台上的灯",
+      "visible_consequence": "前店被照亮",
+      "clarity": {
+        "sharp": ["柜台位置", "后屋门位置", "灯是亮的", "货架通道"],
+        "vague": ["电视黑屏里隐约的房间倒影"]
+      },
+      "anchors_visible": [
+        { "id": "A01", "visibility": "完整可见" },
+        { "id": "A02", "visibility": "完整可见", "state_change": "门几乎闭合" },
+        { "id": "A04", "visibility": "完整可见", "state_change": "黑屏" }
+      ],
+      "reference_images": [],
+      "continuity_with_previous": "无，本张建立场景母版",
+      "foreshadow_events": [
+        { "id": "F1", "event": "plant" },
+        { "id": "F3", "event": "plant" }
+      ],
+      "next_question": "后屋门那道缝里，是不是有光",
+      "prompt": "Use case: photorealistic-natural. Vertical 9:16 smartphone photo, final intended 1080x1920. Ordinary handheld phone photo inside an old small supply shop at night, slightly imperfect framing. Wooden shelves and a glass counter in front, a closed wooden door to the back room on the far left wall with no light around its gap, an old thick black television on the right glass counter with a dark screen faintly reflecting the room. One warm yellow ceiling bulb, cold blue snow-night light through the front window. Camera/shooting mode: main-recorder first-person POV, standing in the middle of the shop, physically reachable. Clarity: keep the counter, the back-room door, the lit bulb and the aisle sharp; the faint reflection in the dark TV only subtle. No readable text, no subtitles, no platform interface, no watermark, no logo, no people.",
+      "avoid": ["cinematic poster", "neat symmetric staging", "any text", "people in frame"],
+      "base_path": "base/frame-01.png",
+      "final_path": "final/frame-01.png"
+    },
+    {
+      "index": 2,
+      "function": "推进",
+      "record_source": "手机照片",
+      "shooter": "侄子",
+      "shooting_mode": "first_person",
+      "camera_position": "靠近后屋门，举机对着门缝",
+      "camera_reachable": true,
+      "time": "21:12",
+      "location_id": "L1",
+      "visible_facts": ["后屋门缝里透出一线暖黄灯光", "门框位置不变"],
+      "should_notice": ["光是从后屋里面透出来的", "门缝比刚才宽了一点"],
+      "character_knows": "自己没开后屋灯，进店时门是黑的",
+      "character_judgment": "可能是走时忘关灯，或线路问题",
+      "action": "凑近门缝看",
+      "visible_consequence": "门缝光更明显",
+      "clarity": {
+        "sharp": ["门缝里的灯光", "门框门扇位置", "光是亮的"],
+        "vague": ["门后看不清的室内"]
+      },
+      "anchors_visible": [
+        { "id": "A01", "visibility": "完整可见" },
+        { "id": "A02", "visibility": "完整可见", "state_change": "门缝略变宽" },
+        { "id": "A05", "visibility": "部分遮挡" }
+      ],
+      "reference_images": ["frame-01 场景母版"],
+      "continuity_with_previous": "同一前店、同一后屋门，仅门缝增加并透光",
+      "foreshadow_events": [{ "id": "F1", "event": "echo" }],
+      "next_question": "如果灯一直关着，脚印是哪来的",
+      "prompt": "Use case: photorealistic-natural. Vertical 9:16 handheld phone photo, final 1080x1920. Close view of the same back-room door in the old supply shop, the wooden leaf now slightly ajar with a thin line of warm yellow light leaking through the gap from inside. Same door frame on the left wall, same pull-cord area. Ordinary warm shop light mixed with the cold light from the gap, realistic phone exposure, a little shaky. Camera/shooting mode: first-person POV, standing right in front of the door, reachable. Spatial anchor contract: keep A01 frame attached to the wall and A02 leaf inside the frame, do not mirror or move the door; only the gap width may change. Clarity: the line of light, the door and frame must be sharp; the room behind stays unreadable. No readable text, no subtitles, no interface, no watermark, no visible person.",
+      "avoid": ["bright light flooding the room", "monster silhouette", "any text", "moving the door to another wall"],
+      "base_path": "base/frame-02.png",
+      "final_path": "final/frame-02.png"
+    },
+    {
+      "index": 3,
+      "function": "误导",
+      "record_source": "手机照片",
+      "shooter": "侄子",
+      "shooting_mode": "first_person",
+      "camera_position": "退回店门，低头拍地面/门口",
+      "camera_reachable": true,
+      "time": "21:18",
+      "location_id": "L1",
+      "visible_facts": ["门口内侧地面有一串带雪水的湿脚印", "脚印从后屋方向延伸、在柜台附近停住"],
+      "should_notice": ["脚印尺码比自己的棉鞋大", "不是自己刚踩的位置"],
+      "character_knows": "自己进店后没去过后屋",
+      "character_judgment": "可能是姑父傍晚来过",
+      "action": "拿自己的鞋去比脚印",
+      "visible_consequence": "脚印明显更大、对不上",
+      "clarity": {
+        "sharp": ["湿脚印", "脚印方向", "鞋印大小对比", "门口地面"],
+        "vague": ["店门外大雪中的远处"]
+      },
+      "anchors_visible": [
+        { "id": "A01", "visibility": "部分遮挡" }
+      ],
+      "reference_images": ["frame-01 场景母版"],
+      "continuity_with_previous": "同一前店，镜头转向门口地面",
+      "foreshadow_events": [{ "id": "F2", "event": "plant" }],
+      "next_question": "人如果在店里，为什么不应声",
+      "prompt": "Use case: photorealistic-natural. Vertical 9:16 phone photo looking down at the floor near the shop entrance, a trail of wet snowy footprints leading from the back-room direction and stopping near the glass counter. The prints are larger than a young man's cotton shoe, melting into the worn floor; cold snow-night light from the entrance, warm interior light. Slightly awkward downward handheld angle. Camera/shooting mode: first-person POV standing at the entrance, reachable. Clarity: the wet prints, their direction and size must be sharp and readable; the snowy outside beyond the door stays vague and bright with no detail. No readable text, no subtitles, no interface, no watermark, no person in frame.",
+      "avoid": ["bloody footprints", "prints ending impossibly mid-air", "any text", "showing a figure outside"],
+      "base_path": "base/frame-03.png",
+      "final_path": "final/frame-03.png"
+    },
+    {
+      "index": 4,
+      "function": "验证",
+      "record_source": "手机照片",
+      "shooter": "侄子",
+      "shooting_mode": "first_person",
+      "camera_position": "推开后屋门，站在门槛外往里拍",
+      "camera_reachable": true,
+      "time": "21:24",
+      "location_id": "L2",
+      "visible_facts": ["后屋灯亮着", "堆货箱", "尽头结霜后窗", "地面有同样的湿脚印延伸到货箱后面"],
+      "should_notice": ["货箱后面像有一块深色旧棉门帘/衣物", "看不到人正脸"],
+      "character_knows": "灯亮、有脚印，但没看见人",
+      "character_judgment": "可能有人躲着，也可能是自己吓自己",
+      "action": "开灯后喊了一声，往里迈半步",
+      "visible_consequence": "货箱后那块深色东西没动",
+      "clarity": {
+        "sharp": ["亮着的灯", "后窗位置", "货箱布局", "地上脚印方向"],
+        "vague": ["货箱后面的深色轮廓", "结霜后窗外"]
+      },
+      "anchors_visible": [
+        { "id": "A03", "visibility": "完整可见" }
+      ],
+      "reference_images": ["frame-01 场景母版", "frame-02"],
+      "continuity_with_previous": "从后屋门口进入，门已被推开，灯亮",
+      "foreshadow_events": [{ "id": "F2", "event": "echo" }],
+      "next_question": "货箱后面到底是货、衣服，还是人",
+      "prompt": "Use case: photorealistic-natural. Vertical 9:16 handheld phone photo from the threshold looking into a small cluttered back storage room, one bare pull-bulb lit warm yellow, stacked cardboard boxes, a small frosted rear window on the far wall, wet footprints on the floor leading behind the boxes. Behind the boxes rests a dark shape like an old quilted curtain or clothing, not moving, no face visible. Camera/shooting mode: first-person POV at the threshold, reachable. Spatial anchor contract: the rear window A03 stays on the far wall at the same height and size, do not move or enlarge it. Clarity: the lit bulb, rear window, box layout and footprint direction sharp; the dark shape behind the boxes and the frosted outside only vague silhouettes. No readable text, no subtitles, no interface, no watermark, no visible face.",
+      "avoid": ["clear monster", "a face in the window", "any text", "rearranging the room"],
+      "base_path": "base/frame-04.png",
+      "final_path": "final/frame-04.png"
+    },
+    {
+      "index": 5,
+      "function": "反证",
+      "record_source": "手机照片",
+      "shooter": "侄子",
+      "shooting_mode": "first_person",
+      "camera_position": "退回前店，关掉后屋灯，对着柜台",
+      "camera_reachable": true,
+      "time": "21:31",
+      "location_id": "L1",
+      "visible_facts": ["后屋灯被关掉、门带上", "前店恢复安静", "柜台电视仍黑屏"],
+      "should_notice": ["身后后屋方向，灯又无声地亮了起来，余光可见"],
+      "character_knows": "明明亲手关了灯、带上门",
+      "character_judgment": "以为是线路问题、松了口气",
+      "action": "放下手机去拿柜台上的账本",
+      "visible_consequence": "余光里后屋门缝再次透光",
+      "clarity": {
+        "sharp": ["柜台", "被带上的后屋门", "自己关灯的手"],
+        "vague": ["余光里重新亮起的门缝光", "电视黑屏倒影"]
+      },
+      "anchors_visible": [
+        { "id": "A02", "visibility": "完整可见", "state_change": "门被带上" },
+        { "id": "A04", "visibility": "完整可见", "state_change": "黑屏" }
+      ],
+      "reference_images": ["frame-01 场景母版"],
+      "continuity_with_previous": "退回前店，关灯带门，其余不变",
+      "foreshadow_events": [{ "id": "F1", "event": "echo" }],
+      "next_question": "如果不是线路，是谁又把灯拉开的",
+      "prompt": "Use case: photorealistic-natural. Vertical 9:16 phone photo back in the front shop, the back-room door now pulled shut after the person turned off its light, the glass counter and old black television in front, quiet warm yellow ceiling light. At the edge of vision, a thin warm light has reappeared around the back-room door gap. Camera/shooting mode: first-person POV near the counter, reachable. Spatial anchor contract: A02 leaf stays inside A01 frame in the same wall, A04 television stays on the right counter, do not mirror or relocate. Clarity: the counter, the shut door and the hand that turned off the light sharp; the reappearing light at the gap and the dark TV reflection subtle and peripheral. No readable text, no subtitles, no interface, no watermark, no person.",
+      "avoid": ["brightly lit room", "obvious ghost", "any text", "moving the TV"],
+      "base_path": "base/frame-05.png",
+      "final_path": "final/frame-05.png"
+    },
+    {
+      "index": 6,
+      "function": "揭示",
+      "record_source": "手机照片",
+      "shooter": "侄子",
+      "shooting_mode": "first_person",
+      "camera_position": "对着柜台上的黑屏电视，准备拍一下黑屏",
+      "camera_reachable": true,
+      "time": "21:37",
+      "location_id": "L1",
+      "visible_facts": ["电视黑屏倒映出前店", "倒影里后屋门已经开了", "门口站着一个浑身是雪的人的轮廓"],
+      "should_notice": ["那人就站在自己身后方向", "门闩根本没闩上"],
+      "character_knows": "只看见电视，还没回头",
+      "character_judgment": "误以为电视里是房间倒影的错觉",
+      "action": "举近手机对准黑屏电视",
+      "visible_consequence": "倒影里那人轮廓更清楚",
+      "clarity": {
+        "sharp": ["黑屏电视", "电视里开着的后屋门", "门的位置"],
+        "vague": ["倒影中浑身是雪的人的轮廓和脸"]
+      },
+      "anchors_visible": [
+        { "id": "A04", "visibility": "完整可见" },
+        { "id": "A02", "visibility": "完整可见", "state_change": "在电视倒影中门已打开" }
+      ],
+      "reference_images": ["frame-01 场景母版", "frame-05"],
+      "continuity_with_previous": "同一柜台同一电视，电视倒映出身后已开的门",
+      "foreshadow_events": [{ "id": "F3", "event": "echo" }],
+      "next_question": "他是什么时候站到身后的",
+      "prompt": "Use case: photorealistic-natural. Vertical 9:16 phone photo aimed at the old black television on the glass counter; its dark screen reflects the front shop. In the reflection the back-room door is now open, and in that doorway stands the vague outline of a person covered in snow, positioned behind the photographer. The person's face is not readable. Camera/shooting mode: first-person POV facing the TV, reachable. Spatial anchor contract: A04 television stays on the right counter facing the shop, A02 door stays within A01 frame on the left wall, do not mirror. Reflection must match the real room layout and camera. Clarity: the dark TV and the open door in reflection sharp; the snow-covered figure only a silhouette with no clear face. No readable text, no subtitles, no interface, no watermark.",
+      "avoid": ["floating face", "gore", "a clearly recognizable monster", "any text"],
+      "base_path": "base/frame-06.png",
+      "final_path": "final/frame-06.png"
+    },
+    {
+      "index": 7,
+      "function": "余波",
+      "record_source": "手机照片",
+      "shooter": "侄子",
+      "shooting_mode": "first_person",
+      "camera_position": "猛地回头，手机也跟着转过去，对着后屋",
+      "camera_reachable": true,
+      "time": "21:38",
+      "location_id": "L1",
+      "visible_facts": ["后屋门大开、灯亮着", "一个浑身是雪的人就站在门内几步远", "地上湿脚印连成一线"],
+      "should_notice": ["他一直都在后屋里", "灯、脚印、门、电视反光全部对上"],
+      "character_knows": "店里真的有另一个人",
+      "character_judgment": "僵住，无法判断对方要做什么",
+      "action": "猛然后退、手机举起",
+      "visible_consequence": "对方站在亮着的门里没动，侄子被逼到柜台",
+      "clarity": {
+        "sharp": ["大开的门", "亮着的灯", "地上脚印连线", "人的位置和人数(一个)"],
+        "vague": ["雪光逆光下那人的脸和表情"]
+      },
+      "anchors_visible": [
+        { "id": "A01", "visibility": "完整可见" },
+        { "id": "A02", "visibility": "完整可见", "state_change": "门大开" },
+        { "id": "A05", "visibility": "完整可见", "state_change": "灯亮" }
+      ],
+      "reference_images": ["frame-01 场景母版", "frame-06"],
+      "continuity_with_previous": "回头后正对已开的后屋门，灯亮、人在",
+      "foreshadow_events": [
+        { "id": "F1", "event": "payoff" },
+        { "id": "F2", "event": "payoff" },
+        { "id": "F3", "event": "payoff" }
+      ],
+      "next_question": "他到底想干什么，还能不能走出这扇门",
+      "prompt": "Use case: photorealistic-natural. Vertical 9:16 shaky phone photo after a sudden turn, facing the back-room door now wide open with the pull-light on warm yellow. A person covered in melted snow stands a few steps inside the doorway, backlit so the face and expression are hard to read; wet footprints form a continuous line on the floor between. The photographer is backed against the glass counter. Camera/shooting mode: first-person POV turning around, reachable, no drone or god's-eye view. Spatial anchor contract: A01 frame and A02 leaf stay on the same left wall, A05 pull-light beside the frame, do not mirror, do not move the doorway; only the leaf is wide open. Ending beat: the lit light, the footprints, the door and the earlier TV reflection all connect to one real person who was there the whole time; leave a visible consequence. Clarity: the open door, lit bulb, footprint line and single person's position sharp; the backlit face vague. No readable text, no subtitles, no interface, no watermark, no gore.",
+      "avoid": ["supernatural monster anatomy", "gore", "new creature", "any text", "mirroring the doorway"],
+      "base_path": "base/frame-07.png",
+      "final_path": "final/frame-07.png"
+    }
+  ],
+  "publishing": {
+    "title_options": [
+      "雪夜替姑父看店，后屋的灯关了又亮",
+      "12月某夜，供销社后屋的那个人"
+    ],
+    "caption": {
+      "hook": "替姑父看店的第三个雪夜，后屋那盏灯，我记得走的时候是关的。",
+      "process": "本来盘点完就要锁门，门缝先是透光，地上又多了串比我鞋大的脚印。我把后屋灯关了，门带上，回前台拿账本。",
+      "open_question": "最后两张是电视黑屏和我回头时拍的，到现在没想明白他是什么时候进来的。"
+    },
+    "hashtags": ["伪纪实", "手机摄影", "悬疑", "雪夜", "图文故事"]
+  }
+}

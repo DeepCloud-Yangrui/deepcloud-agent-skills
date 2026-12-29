@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音 BGM 提取"
+  short_description: "从抖音分享文案查配乐信息，从本地视频分离伴奏或导出完整音轨"
+  default_prompt: "用 $douyin-bgm 查这条抖音的配乐信息，有本地视频时帮我分离背景音乐。"

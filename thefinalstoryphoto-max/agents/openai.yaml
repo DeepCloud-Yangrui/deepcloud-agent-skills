@@ -1,0 +1,4 @@
+interface:
+  display_name: "theFinalStoryphoto-Max"
+  short_description: "以可迁移的故事方法与题材质感完善9:16图文，保留角色所见、客观机位和小段审查"
+  default_prompt: "使用 $thefinalstoryphoto-max，把我的构想写成故事与分镜，并匹配本篇的视觉质感，先不生图。"

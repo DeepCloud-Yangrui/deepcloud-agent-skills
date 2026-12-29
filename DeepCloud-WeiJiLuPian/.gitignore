@@ -1,0 +1,5 @@
+.pytest-tmp/
+test-tmp-*/
+tests/_runtime/
+__pycache__/
+*.py[cod]

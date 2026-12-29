@@ -1,0 +1,9 @@
+{
+  "S01": {
+    "narrative": true,
+    "continuity": true,
+    "visual": true,
+    "decision": "accept",
+    "notes": "主阅读任务明确，锚点可用于下一段"
+  }
+}
